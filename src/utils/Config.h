@@ -1,0 +1,3 @@
+#include <QSettings>
+
+class Config {};
