@@ -11,7 +11,9 @@ GlobalHotkey::GlobalHotkey(QObject* parent)
 
 GlobalHotkey::~GlobalHotkey()
 {
-    UnregisterHotKey(nullptr, HOTKEY_ID);
+    UnregisterHotKey(nullptr, KANJI_HOTKEY_ID);
+    UnregisterHotKey(nullptr, AUDIO_HOTKEY_ID);
+    UnregisterHotKey(nullptr, SEARCH_HOTKEY_ID);
 
     QCoreApplication::instance()->removeNativeEventFilter(this);
 }
@@ -20,10 +22,20 @@ bool GlobalHotkey::registerHotkey()
 {
     return RegisterHotKey(
         nullptr,
-        HOTKEY_ID,
+        KANJI_HOTKEY_ID,
         MOD_CONTROL | MOD_SHIFT | MOD_NOREPEAT,
-        'J'
-    );
+        'K') &&
+        RegisterHotKey(
+            nullptr,
+            AUDIO_HOTKEY_ID,
+            MOD_CONTROL | MOD_SHIFT | MOD_NOREPEAT,
+            'L') &&
+        RegisterHotKey(
+            nullptr,
+            AUDIO_HOTKEY_ID,
+            MOD_CONTROL | MOD_SHIFT | MOD_NOREPEAT,
+            'J')
+        ; 
 }
 
 bool GlobalHotkey::nativeEventFilter(
@@ -35,15 +47,36 @@ bool GlobalHotkey::nativeEventFilter(
     {
         MSG* msg = static_cast<MSG*>(message);
 
-        if (msg->message == WM_HOTKEY &&
-            msg->wParam == HOTKEY_ID)
+        if (msg->message == WM_HOTKEY)
         {
-            emit triggered();
+            if (msg->wParam == KANJI_HOTKEY_ID)
+            {
+                emit kanji_triggered();
 
-            if (result)
-                *result = 0;
+                if (result)
+                    *result = 0;
 
-            return true;
+                return true;
+            }
+            else if (msg->wParam == AUDIO_HOTKEY_ID)
+            {
+                emit audio_triggered();
+
+                if (result)
+                    *result = 0;
+
+                return true;
+            }
+
+            else if (msg->wParam == SEARCH_HOTKEY_ID)
+            {
+                emit search_triggered();
+
+                if (result)
+                    *result = 0;
+
+                return true;
+            }
         }
     }
 

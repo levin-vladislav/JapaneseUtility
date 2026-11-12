@@ -7,13 +7,13 @@
 
 class NetworkManager
 {
-	QNetworkAccessManager* manager;
+	static QNetworkAccessManager* manager;
 
 signals:
-	void managerFinished(QNetworkReply* reply, TranslateWidget* widget);
+	static void managerFinished(QNetworkReply* reply);
 
 public:
-	void sendRequest(const QString& text, TranslateWidget* widget);
+	static void sendRequest(const QString& text);
 	NetworkManager();
 
 };

@@ -14,7 +14,7 @@ void InputSender::copy()
     inputs[0].ki.dwFlags = KEYEVENTF_KEYUP;
 
     inputs[1].type = INPUT_KEYBOARD;
-    inputs[1].ki.wVk = 'J';
+    inputs[1].ki.wVk = 'K';
     inputs[1].ki.dwFlags = KEYEVENTF_KEYUP;
 
     inputs[2].type = INPUT_KEYBOARD;

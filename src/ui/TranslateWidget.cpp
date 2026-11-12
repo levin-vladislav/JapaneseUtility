@@ -39,21 +39,21 @@ TranslateWidget::TranslateWidget(QWidget* parent)
             pinned = checked;
         });
 
-    QTimer::singleShot(50, this, [this]
-        {
-            qDebug() << "Ctrl Shift J";
-            //QGuiApplication::clipboard()->text()
-            networkManager.sendRequest(QGuiApplication::clipboard()->text(), widget);
-            widget->setText("Loading...");
-            ClipboardBackup::restore();
-        });
+    //QTimer::singleShot(50, this, [this]
+    //    {
+    //        qDebug() << "Ctrl Shift J";
+    //        //QGuiApplication::clipboard()->text()
+    //        networkManager.sendRequest(QGuiApplication::clipboard()->text(), widget);
+    //        widget->setText("Loading...");
+    //        ClipboardBackup::restore();
+    //    });
 
-    widget->resize(250, 120);
-    widget->move(QCursor::pos() + QPoint(20, 20));
-    widget->show();
-    widget->raise();
-    widget->activateWindow();
-    widget->setFocus();
+    //widget->resize(250, 120);
+    //widget->move(QCursor::pos() + QPoint(20, 20));
+    //widget->show();
+    //widget->raise();
+    //widget->activateWindow();
+    //widget->setFocus();
 }
 
 TranslateWidget::~TranslateWidget()
