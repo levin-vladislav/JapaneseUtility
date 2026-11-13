@@ -32,7 +32,7 @@ bool GlobalHotkey::registerHotkey()
             'L') &&
         RegisterHotKey(
             nullptr,
-            AUDIO_HOTKEY_ID,
+            SEARCH_HOTKEY_ID,
             MOD_CONTROL | MOD_SHIFT | MOD_NOREPEAT,
             'J')
         ; 

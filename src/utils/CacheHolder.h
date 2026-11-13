@@ -1,12 +1,9 @@
 #include "KanjiData.h"
-#include <vector>
+#include <unordered_map>
 
 struct CacheHolder
 {
 	/* Caches kanjis and returns them if requested
 	*/
-
-	static bool containKanji(char character);
-
-	static std::vector<KanjiData> cachedKanjis;
+	static std::unordered_map<QString,KanjiData> cachedKanjis;
 };

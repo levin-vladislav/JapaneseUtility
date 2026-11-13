@@ -1,8 +1,8 @@
 #include "Config.h"
 
-QSettings Config::settings("Levislav", "JapaneseUtility");
-
-Config::Config() {}
+Config::Config() :
+	settings("Levislav", "JapaneseUtility")
+{}
 
 QVariant Config::get(QString key)
 {

@@ -1,17 +1,16 @@
 #include <qjsonobject.h>
 #include <qstring.h>
 
-class KanjiData
+struct KanjiData
 {
-	QJsonObject json;
-public:
-	KanjiData(QJsonObject object);
-	QString getKanjiCharacter();
-	QString getKanjiMeaning();
-	QString getOnyomi();
-	QString getKunyomi();
-	QString getRadicalCharacter();
-	QString getRadicalMeaning();
-	int getKanjiStrokeNumber();
-	int getRadicalStrokeNumber();
+	KanjiData(QJsonObject json);
+	KanjiData();
+	const QString kanjiCharacter;
+	const QString kanjiMeaning;
+	const QString onyomi;
+	const QString kunyomi;
+	const QString radicalCharacter;
+	const QString radicalMeaning;
+	const int kanjiStrokeNumber;
+	const int radicalStrokeNumber;
 };

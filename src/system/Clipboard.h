@@ -6,8 +6,8 @@
 
 class ClipboardBackup
 {
-	static QMimeData* backup;
+	QMimeData* backup;
 public:
-	static void save();
-	static void restore();
+	void save();
+	void restore();
 };

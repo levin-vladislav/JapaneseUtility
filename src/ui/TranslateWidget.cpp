@@ -33,27 +33,18 @@ TranslateWidget::TranslateWidget(QWidget* parent)
     auto* pinButton = new QPushButton("📌", this);
     pinButton->setCheckable(true);
 
-    connect(pinButton, &QPushButton::toggled,
-        this, [this](bool checked)
-        {
-            pinned = checked;
-        });
-
-    //QTimer::singleShot(50, this, [this]
+    //connect(pinButton, &QPushButton::toggled,
+    //    this, [this](bool checked)
     //    {
-    //        qDebug() << "Ctrl Shift J";
-    //        //QGuiApplication::clipboard()->text()
-    //        networkManager.sendRequest(QGuiApplication::clipboard()->text(), widget);
-    //        widget->setText("Loading...");
-    //        ClipboardBackup::restore();
+    //        pinned = checked;
     //    });
 
-    //widget->resize(250, 120);
-    //widget->move(QCursor::pos() + QPoint(20, 20));
-    //widget->show();
-    //widget->raise();
-    //widget->activateWindow();
-    //widget->setFocus();
+    resize(250, 120);
+    move(QCursor::pos() + QPoint(20, 20));
+    show();
+    raise();
+    activateWindow();
+    setFocus();
 }
 
 TranslateWidget::~TranslateWidget()

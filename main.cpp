@@ -1,4 +1,5 @@
 #include "src/JapaneseUtility.h"
+#include "src/utils/Config.h"
 
 using namespace std;
 

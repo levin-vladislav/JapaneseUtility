@@ -1,6 +1,14 @@
-//#include "NetworkManager.h"
-//#include "../utils/KanjiData.h"
-//
+#pragma once
+#include "NetworkManager.h"
+#include "../utils/KanjiData.h"
+
+NetworkManager::NetworkManager()
+	: manager(QNetworkAccessManager())
+
+{
+
+}
+
 //void NetworkManager::managerFinished
 //(QNetworkReply* reply, TranslateWidget* widget)
 //{
@@ -42,12 +50,9 @@
 //    reply->deleteLater();
 //
 //}
-//
-//NetworkManager::NetworkManager()
-//{
-//    manager = new QNetworkAccessManager();
-//}
-//
+
+
+
 //void NetworkManager::sendRequest(const QString& text, TranslateWidget* widget)
 //{
 //    QNetworkRequest request(

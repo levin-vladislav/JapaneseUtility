@@ -21,24 +21,32 @@
 #include "system/Clipboard.h"
 #include "ui/TranslateWidget.h"
 #include "networking/NetworkManager.h"
+#include "networking/KanjiAliveApi.h"
 #include "utils/Config.h"
 #include "utils/WindowHelper.h"
+#include "utils/CacheHolder.h"
 
 
 class JapaneseUtility
 {
 	GlobalHotkey hotkey;
 	std::vector<QWidget*> widgets;	
+	KanjiAliveApi* kanjiAliveApi;
+	Config settings;
+	ClipboardBackup clipboardBackup;
+	QNetworkAccessManager* networkManager;
 	
 public:
 	JapaneseUtility();
 	void launchPdfReader();
 
-	static void showKanjiInfo(); 
+	void showKanjiInfo(); 
 	// shows selected kanji info in a widget
 
-	static void playAudio();
+	void playAudio();
 	// plays the audio track with given number
+
+	void search();
 
 
 };

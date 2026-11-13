@@ -48,7 +48,7 @@ qt_add_executable(JapaneseUtility #WIN32
     src/utils/KanjiData.cpp src/utils/KanjiData.h
     src/utils/Config.cpp src/utils/Config.h
     src/utils/CacheHolder.cpp src/utils/CacheHolder.h
-    src/utils/WindowHelper.cpp src/utils/WindowHelper.h
+    #src/utils/WindowHelper.cpp src/utils/WindowHelper.h
     
 
 
