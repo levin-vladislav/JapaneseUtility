@@ -38,6 +38,7 @@ qt_add_executable(JapaneseUtility #WIN32
 
     # UI
     src/ui/TranslateWidget.cpp src/ui/TranslateWidget.h
+    src/ui/AudioWidget.cpp src/ui/AudioWidget.h
 
     # NETWORKING
     src/networking/NetworkManager.cpp src/networking/NetworkManager.h
@@ -48,7 +49,7 @@ qt_add_executable(JapaneseUtility #WIN32
     src/utils/KanjiData.cpp src/utils/KanjiData.h
     src/utils/Config.cpp src/utils/Config.h
     src/utils/CacheHolder.cpp src/utils/CacheHolder.h
-    #src/utils/WindowHelper.cpp src/utils/WindowHelper.h
+    src/utils/AudioPlayer.cpp src/utils/AudioPlayer.h
     
 
 

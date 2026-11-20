@@ -1,5 +1,8 @@
 # TODO list
 
-- Config
-- CacheHolder
+- Config - done
+- CacheHolder - done
+- Audio playing
+- Search api
 - UI
+- Documentation + Comments

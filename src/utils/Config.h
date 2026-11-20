@@ -17,7 +17,8 @@ private:
 	{
 		{"pdfReaderLink", "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"},
 		{"homeFile", "C:\\Users\\levislav\\Documents\\Japanese\\Main_Textbook.pdf"},
-		{"page", 0}
+		{"page", 0},
+		{"audioLink", "C:\\Users\\levislav\\Documents\\Japanese\\Minna no nihongo 1\\minna_shokyu_1_0%1.mp3"}
 	};
 	
 };

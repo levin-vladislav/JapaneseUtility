@@ -25,6 +25,7 @@
 #include "utils/Config.h"
 #include "utils/WindowHelper.h"
 #include "utils/CacheHolder.h"
+#include "utils/AudioPlayer.h"
 
 
 class JapaneseUtility
@@ -35,6 +36,8 @@ class JapaneseUtility
 	Config settings;
 	ClipboardBackup clipboardBackup;
 	QNetworkAccessManager* networkManager;
+	AudioPlayer audioPlayer;
+
 	
 public:
 	JapaneseUtility();
